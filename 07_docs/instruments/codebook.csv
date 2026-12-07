@@ -1,0 +1,200 @@
+code,form,type,values,range,reverse_scored,attention_key,critical
+P_A1,07,single choice,Deaf GhSL user (co-designer) | Teacher of the deaf | GhSL interpreter | Other,,no,none,no
+P_A2,07,single choice,Under 5 | 5 to 9 | 10 to 19 | 20 or more,,no,none,no
+P_A3,07,single choice,School for the deaf | Inclusive school | Association of the deaf | Other,,no,none,no
+P_A4,07,short text,CHECK list,,no,none,no
+C01_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C01_clear,07,yes/no,Yes | No,,no,none,no
+C01_variant,07,yes/no,Yes | No,,no,none,no
+C02_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C02_clear,07,yes/no,Yes | No,,no,none,no
+C02_variant,07,yes/no,Yes | No,,no,none,no
+C03_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C03_clear,07,yes/no,Yes | No,,no,none,no
+C03_variant,07,yes/no,Yes | No,,no,none,no
+C04_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C04_clear,07,yes/no,Yes | No,,no,none,no
+C04_variant,07,yes/no,Yes | No,,no,none,no
+C05_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C05_clear,07,yes/no,Yes | No,,no,none,no
+C05_variant,07,yes/no,Yes | No,,no,none,no
+C06_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C06_clear,07,yes/no,Yes | No,,no,none,no
+C06_variant,07,yes/no,Yes | No,,no,none,no
+C07_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C07_clear,07,yes/no,Yes | No,,no,none,no
+C07_variant,07,yes/no,Yes | No,,no,none,no
+C08_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C08_clear,07,yes/no,Yes | No,,no,none,no
+C08_variant,07,yes/no,Yes | No,,no,none,no
+C09_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C09_clear,07,yes/no,Yes | No,,no,none,no
+C09_variant,07,yes/no,Yes | No,,no,none,no
+C10_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C10_clear,07,yes/no,Yes | No,,no,none,no
+C10_variant,07,yes/no,Yes | No,,no,none,no
+C11_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C11_clear,07,yes/no,Yes | No,,no,none,no
+C11_variant,07,yes/no,Yes | No,,no,none,no
+C12_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C12_clear,07,yes/no,Yes | No,,no,none,no
+C12_variant,07,yes/no,Yes | No,,no,none,no
+C13_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C13_clear,07,yes/no,Yes | No,,no,none,no
+C13_variant,07,yes/no,Yes | No,,no,none,no
+C14_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C14_clear,07,yes/no,Yes | No,,no,none,no
+C14_variant,07,yes/no,Yes | No,,no,none,no
+C15_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C15_clear,07,yes/no,Yes | No,,no,none,no
+C15_variant,07,yes/no,Yes | No,,no,none,no
+C16_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C16_clear,07,yes/no,Yes | No,,no,none,no
+C16_variant,07,yes/no,Yes | No,,no,none,no
+C17_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C17_clear,07,yes/no,Yes | No,,no,none,no
+C17_variant,07,yes/no,Yes | No,,no,none,no
+C18_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C18_clear,07,yes/no,Yes | No,,no,none,no
+C18_variant,07,yes/no,Yes | No,,no,none,no
+C19_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C19_clear,07,yes/no,Yes | No,,no,none,no
+C19_variant,07,yes/no,Yes | No,,no,none,no
+C20_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C20_clear,07,yes/no,Yes | No,,no,none,no
+C20_variant,07,yes/no,Yes | No,,no,none,no
+C21_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C21_clear,07,yes/no,Yes | No,,no,none,no
+C21_variant,07,yes/no,Yes | No,,no,none,no
+C22_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C22_clear,07,yes/no,Yes | No,,no,none,no
+C22_variant,07,yes/no,Yes | No,,no,none,no
+C23_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C23_clear,07,yes/no,Yes | No,,no,none,no
+C23_variant,07,yes/no,Yes | No,,no,none,no
+C24_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C24_clear,07,yes/no,Yes | No,,no,none,no
+C24_variant,07,yes/no,Yes | No,,no,none,no
+C25_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C25_clear,07,yes/no,Yes | No,,no,none,no
+C25_variant,07,yes/no,Yes | No,,no,none,no
+C26_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C26_clear,07,yes/no,Yes | No,,no,none,no
+C26_variant,07,yes/no,Yes | No,,no,none,no
+C27_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C27_clear,07,yes/no,Yes | No,,no,none,no
+C27_variant,07,yes/no,Yes | No,,no,none,no
+C28_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C28_clear,07,yes/no,Yes | No,,no,none,no
+C28_variant,07,yes/no,Yes | No,,no,none,no
+C29_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C29_clear,07,yes/no,Yes | No,,no,none,no
+C29_variant,07,yes/no,Yes | No,,no,none,no
+C30_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C30_clear,07,yes/no,Yes | No,,no,none,no
+C30_variant,07,yes/no,Yes | No,,no,none,no
+C31_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C31_clear,07,yes/no,Yes | No,,no,none,no
+C31_variant,07,yes/no,Yes | No,,no,none,no
+C32_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C32_clear,07,yes/no,Yes | No,,no,none,no
+C32_variant,07,yes/no,Yes | No,,no,none,no
+C33_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C33_clear,07,yes/no,Yes | No,,no,none,no
+C33_variant,07,yes/no,Yes | No,,no,none,no
+C34_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C34_clear,07,yes/no,Yes | No,,no,none,no
+C34_variant,07,yes/no,Yes | No,,no,none,no
+C35_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C35_clear,07,yes/no,Yes | No,,no,none,no
+C35_variant,07,yes/no,Yes | No,,no,none,no
+C36_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C36_clear,07,yes/no,Yes | No,,no,none,no
+C36_variant,07,yes/no,Yes | No,,no,none,no
+C37_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C37_clear,07,yes/no,Yes | No,,no,none,no
+C37_variant,07,yes/no,Yes | No,,no,none,no
+C38_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C38_clear,07,yes/no,Yes | No,,no,none,no
+C38_variant,07,yes/no,Yes | No,,no,none,no
+C39_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C39_clear,07,yes/no,Yes | No,,no,none,no
+C39_variant,07,yes/no,Yes | No,,no,none,no
+C40_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C40_clear,07,yes/no,Yes | No,,no,none,no
+C40_variant,07,yes/no,Yes | No,,no,none,no
+C41_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C41_clear,07,yes/no,Yes | No,,no,none,no
+C41_variant,07,yes/no,Yes | No,,no,none,no
+C42_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C42_clear,07,yes/no,Yes | No,,no,none,no
+C42_variant,07,yes/no,Yes | No,,no,none,no
+C43_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C43_clear,07,yes/no,Yes | No,,no,none,no
+C43_variant,07,yes/no,Yes | No,,no,none,no
+C44_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C44_clear,07,yes/no,Yes | No,,no,none,no
+C44_variant,07,yes/no,Yes | No,,no,none,no
+C45_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C45_clear,07,yes/no,Yes | No,,no,none,no
+C45_variant,07,yes/no,Yes | No,,no,none,no
+C46_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C46_clear,07,yes/no,Yes | No,,no,none,no
+C46_variant,07,yes/no,Yes | No,,no,none,no
+C47_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C47_clear,07,yes/no,Yes | No,,no,none,no
+C47_variant,07,yes/no,Yes | No,,no,none,no
+C48_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C48_clear,07,yes/no,Yes | No,,no,none,no
+C48_variant,07,yes/no,Yes | No,,no,none,no
+C49_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C49_clear,07,yes/no,Yes | No,,no,none,no
+C49_variant,07,yes/no,Yes | No,,no,none,no
+C50_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C50_clear,07,yes/no,Yes | No,,no,none,no
+C50_variant,07,yes/no,Yes | No,,no,none,no
+C51_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C51_clear,07,yes/no,Yes | No,,no,none,no
+C51_variant,07,yes/no,Yes | No,,no,none,no
+C52_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C52_clear,07,yes/no,Yes | No,,no,none,no
+C52_variant,07,yes/no,Yes | No,,no,none,no
+C53_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C53_clear,07,yes/no,Yes | No,,no,none,no
+C53_variant,07,yes/no,Yes | No,,no,none,no
+C54_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C54_clear,07,yes/no,Yes | No,,no,none,no
+C54_variant,07,yes/no,Yes | No,,no,none,no
+C55_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C55_clear,07,yes/no,Yes | No,,no,none,no
+C55_variant,07,yes/no,Yes | No,,no,none,no
+C56_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C56_clear,07,yes/no,Yes | No,,no,none,no
+C56_variant,07,yes/no,Yes | No,,no,none,no
+C57_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C57_clear,07,yes/no,Yes | No,,no,none,no
+C57_variant,07,yes/no,Yes | No,,no,none,no
+C58_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C58_clear,07,yes/no,Yes | No,,no,none,no
+C58_variant,07,yes/no,Yes | No,,no,none,no
+C59_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C59_clear,07,yes/no,Yes | No,,no,none,no
+C59_variant,07,yes/no,Yes | No,,no,none,no
+C60_rel,07,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,1-4,no,none,yes
+C60_clear,07,yes/no,Yes | No,,no,none,no
+C60_variant,07,yes/no,Yes | No,,no,none,no
+P_D1,07,single choice,14 | 15 | 16 | 17 | 18 | 19 | 20,14-20,no,none,yes
+P_D2,07,single choice,0 | 1 | 2 | 3 | 4 or more,0-4,no,none,yes
+P_D3,07,single choice,1 s | 2 s | 3 s | 5 s | 8 s | longer,,no,none,yes
+P_D4,07,single choice,Wrong word | Missed sign | Equally bad,,no,none,yes
+T_A1,08,single choice,Under 5 | 5 to 9 | 10 to 19 | 20 or more,,no,none,no
+T_A2,08,yes/no,Yes | No,,no,none,no
+T_A3,08,single choice,None | A few signs | Basic phrases,,no,none,no
+T_A4,08,yes/no skip,Yes | No,,no,none,yes
+guess,08,single choice,1 to K | dont_know,1-K,no,none,yes
+S_B1,09,single choice band,18 to 24 | 25 to 34 | 35 to 44 | 45 to 54 | 55 or older | Prefer not to say,,no,none,no
+S_B2,09,single choice,Woman | Man | Prefer not to say,,no,none,no
+S_B3,09,single choice band,Before 6 | 6 to 12 | 13 to 17 | 18 or older | Prefer not to say,,no,none,no
+S_B4,09,single choice band,Under 5 | 5 to 9 | 10 to 19 | 20 or more,,no,none,no
+S_B5,09,short text,CHECK list | Prefer not to say,,no,none,no
+S_B6,09,single choice,Right | Left | Both,,no,none,no

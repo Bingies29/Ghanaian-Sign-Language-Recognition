@@ -1,0 +1,17 @@
+field,file,type,meaning,allowed values
+time,device_log.csv,ISO time,When the row was written,YYYY-MM-DDTHH:MM:SS
+phase,device_log.csv,text,Life-cycle phase,alpha | beta | measure
+session_id,device_log.csv,text,Recording session code,free text without names
+signer,device_log.csv,text,Pseudonymous signer code,S01 to S15
+prompt_gloss,device_log.csv,integer,Gloss shown on the screen (the label),1 to K
+rep,device_log.csv,integer,Repetition number,1 to 5
+role,device_log.csv,text,Adaptation or test repetition (from the seeded split),adapt | test
+model,device_log.csv,text,Model used for a cost run,main_pretrained | L5_matched | L3_all_joints | L2b_device_dtw
+capture_setting,device_log.csv,text,MediaPipe Holistic setting,lite | full
+latency_s,device_log.csv,seconds,End of sign to answer,positive number
+mean_power_w,device_log.csv,watts,Mean power during the run (meter),positive number
+cpu_temp_c,device_log.csv,degrees C,CPU temperature,number
+throttled,device_log.csv,true/false,Firmware throttle flag,True | False
+top5,device_log.csv,text,Five best glosses,space-separated gloss ids
+missing_rate,device_log.csv,0 to 1,Share of points missing in the sign,0 to 1
+keypoint_file,device_log.csv,file name,Keypoints of one sign,<signer>_g<gloss>_r<rep>.npy

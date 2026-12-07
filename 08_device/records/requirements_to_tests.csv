@@ -1,0 +1,11 @@
+id,type,requirement,number,source,test,gate
+R1,S,No video frame is written to storage,0 frames on disk,Proposal 6.4b and form 09,Search storage for image or video files after a session,G2
+R2,S,Face mesh discarded before storage,54 points only per frame,Proposal 5.5,Inspect a keypoint file shape (T 54 2),G1
+R3,P,Spoken answer after the end of a sign,within the panel's budget (form 07 D3) CHECK,Panel,Latency runs 30 per setting,G2
+R4,P,No thermal throttling in a session,0 throttle flags in 30 minutes,Appendix B,Soak test with health logger,G2
+R5,W,Energy per recognition measured,joules per recognition reported per setting,Proposal RQ3,Energy runs with the meter,G2
+R6,F,Recognises the K signs offline,works with network unplugged,Proposal 6.4b,Round-trip test offline,G2
+R7,F,Every log row carries a phase tag,alpha beta or measure,Appendix B,Unit test and log inspection,G1
+R8,E,Survives a power cut without losing logs,last complete row kept,Ghana field conditions,Power-cut test,G2
+R9,E,Correct time without internet,clock drift under 1 minute per day CHECK,Appendix B,Clock test with the RTC battery,G2
+R10,C,Parts cost a partner can afford,total in cedis CHECK,Proposal 6.4b,Parts list total,G0

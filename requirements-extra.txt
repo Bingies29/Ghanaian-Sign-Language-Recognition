@@ -1,0 +1,5 @@
+# Raspberry Pi 5 and keypoint extraction only (Appendix B). Not needed for the demo.
+# CHECK on the Pi: a mediapipe wheel exists for its Python version and Arm (aarch64) before you install.
+mediapipe
+pose-format
+# picamera2 comes from the Raspberry Pi OS package manager: sudo apt install python3-picamera2

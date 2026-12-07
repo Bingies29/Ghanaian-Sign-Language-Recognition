@@ -1,0 +1,13 @@
+item,exact_model,quantity,purpose,price_cedis,supplier,date_checked
+Single-board computer,Raspberry Pi 5 4GB (see Appendix B design change D1),1,Runs capture and all models,CHECK,CHECK,CHECK
+Power supply,Raspberry Pi 27W USB-C Power Supply (5.1 V 5 A) with UK type G plug,1,Stable power for the Pi 5,CHECK,CHECK,CHECK
+Cooling,Raspberry Pi Active Cooler for Pi 5,1,Prevents thermal throttling,CHECK,CHECK,CHECK
+Camera,Raspberry Pi Camera Module 3 (standard lens),1,Keypoint capture,CHECK,CHECK,CHECK
+Camera cable,Pi 5 camera cable (22-pin mini to 15-pin standard) CHECK length,1,Connects the camera to the Pi 5,CHECK,CHECK,CHECK
+Display,7-inch screen (Raspberry Pi Touch Display 2 or HDMI 7-inch) CHECK,1,Shows the prompt and the answer,CHECK,CHECK,CHECK
+Speaker,USB speaker (the Pi 5 has no 3.5 mm audio jack) CHECK,1,Speaks the recognised word,CHECK,CHECK,CHECK
+Storage,microSD 32 GB or larger (A2 class),2,System and a spare clone,CHECK,CHECK,CHECK
+Clock battery,Raspberry Pi RTC battery for the Pi 5 J5 connector CHECK,1,Correct timestamps offline,CHECK,CHECK,CHECK
+Power meter,USB-C inline power meter rated 5 A (logging model preferred) CHECK,1,Energy per recognition,CHECK,CHECK,CHECK
+Case and stand,Case with cooler clearance plus camera mount or tripod,1,Stable camera height,CHECK,CHECK,CHECK
+Backup power,Small UPS or power station with an AC outlet CHECK,1,Power-cut test and field sessions,CHECK,CHECK,CHECK

@@ -1,0 +1,7 @@
+dataset,kind (S system / U user-end / L label),script,only role,feeds,who may see,kept until
+Live keypoint files (measure phase),U,build_live_npz.py then 04_src scripts,Test repetitions: test. Adaptation repetitions: k-shot adaptation only,Tables 2 3 5 and Figures 2 3,Group and supervisor,Restricted archive (box 6) or deleted at the end of the study CHECK
+Prompt gloss per sign,L,device_log.csv,Label of each sign,All tables,Group and supervisor,With the keypoints
+Device log cost fields (measure phase),S,04_src/07_cost.py,Cost only,Table 4,Public (no personal data),Release
+Health log,S,device_log.py,Device checks only,Appendix B records,Group,Release
+Alpha and beta logs,S and U,none,Rehearsal only. Never results,none,Group,Deleted after G4 CHECK
+Teacher sheets,U,04_src/import_forms.py,L2 rung only,Table 3,Group and supervisor,Private store

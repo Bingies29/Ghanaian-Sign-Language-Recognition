@@ -1,0 +1,1 @@
+id,date,found_in (unit/integration/system/alpha/beta),severity (S1 stops work / S2 wrong result / S3 cosmetic),description,fix,retested_on,closed_by

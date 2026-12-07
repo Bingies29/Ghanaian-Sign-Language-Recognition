@@ -1,0 +1,15 @@
+# systemd unit: starts the recogniser app at power-on (Appendix B, Part 2). CHECK paths and user on the Pi.
+[Unit]
+Description=GhSL classroom sign recogniser (keypoints only)
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/ghsl-spoter-transfer
+ExecStart=/home/pi/ghsl-spoter-transfer/.venv/bin/python 08_device/device_app/recogniser_app.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

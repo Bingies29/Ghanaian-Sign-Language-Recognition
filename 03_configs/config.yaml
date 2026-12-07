@@ -1,0 +1,74 @@
+# REAL STUDY settings. Every line marked CHECK is confirmed with your supervisor before the first real run.
+# Fixed before any GhSL data exist: seeds, the repetition split, the margin rule, the test families. Never changed after results.
+mode: real
+seed: 379                          # SPOTER's default seed (train.py)
+seeds: [379, 380, 381, 382, 383]   # at least 5
+paths:
+  data_dir: 02_data/live
+  live_npz: 02_data/live/ghsl_live.npz          # built from the Pi's keypoint files (Appendix A, A12)
+  source_npz: 02_data/raw/asl_citizen_subset.npz # MediaPipe keypoints of the ASL Citizen sign subset
+  lexicon_npz: 02_data/raw/lexicon_54.npz        # GhSL Lexicon references mapped from OpenPose to 54 points
+  teacher_csv: 02_data/human/teacher_clean.csv
+  device_log_csv: 02_data/live/device_log.csv
+  logs_dir: 05_experiments/logs
+  tables_dir: 06_results/tables
+  figures_dir: 06_results/figures
+sources:
+  spoter_repo: https://github.com/maty-bohacek/spoter
+  spoter_commit: null              # CHECK: pin the hash on day 1 and write it here
+  spoter_pose_repo: https://github.com/ZurichNLP/spoter-pose
+  spoter_pose_commit: null         # CHECK: pin the hash on day 1
+  lexicon_url: https://zenodo.org/records/4533753/files/GSL_openpose_data.zip   # CHECK the exact file link on the Zenodo page
+  lexicon_md5: 40d58ec4f1a4f8bf9ad7f9c2ed893e6e
+  wlasl_release_base: https://github.com/maty-bohacek/spoter/releases/download/supplementary-data/
+  wlasl_assets: [CHECK_asset_names_on_the_release_page]
+wlasl_rebuild:
+  epochs: 350                      # the paper. The code default is 100: always pass 350
+  lr: 0.001
+  train_csv: CHECK_train.csv
+  val_csv: CHECK_val.csv
+  test_csv: CHECK_test.csv
+data:
+  n_signers: null                  # 10 to 15. Floor 10
+  n_signs: null                    # K = 30 to 50, set by the co-designer panel
+  reps: 5
+  adapt_reps: 3
+  test_reps: 2
+  frames: null                     # null = every frame, as SPOTER
+model:
+  backend: spoter_local            # spoter_local reproduces SPOTER's layout. CHECK against the cloned code on day 1
+  hidden_dim: 108
+  heads: 9
+  enc_layers: 6
+  dec_layers: 6
+  ff_dim: 2048
+  pos_mode: single                 # as the released code. Recorded in 01_audit/known_differences.md
+train:
+  optimizer: sgd                   # SPOTER: plain SGD
+  batch_size: 1                    # SPOTER code
+  lr: 0.001
+  pretrain_epochs: 30              # spoter-pose ASL Citizen recipe
+  freeze_epochs: 30
+  finetune_epochs: 120
+  finetune_lr_factor: 0.1
+  scratch_epochs: 150              # matched: same total GhSL epochs
+  paper_epochs: 350
+  adapt_steps: 50                  # CHECK: fixed before the first recording
+  k_values: [0, 1, 2, 3]
+stats:
+  alpha: 0.05
+  bootstrap: 10000
+  margin_floor_points: 5.0         # one more correct sign per 20 attempts. CHECK with the panel before recording
+  wlasl_seed_sd_points: null       # fill from Table 1 in week 2. Margin = max(5.0, 2 x SD)
+  family_p: [L1_floor, L2_teacher, L2b_lexicon_dtw, L2b_device_dtw, L3_all_joints, L4_paper_scratch, L5_matched]
+  family_s: [L5_matched@k1, L5_matched@k2, L5_matched@k3, L5_hands_only, L5_body_only]
+  positive_control_sims: 200
+  positive_control_signers: 10
+trust:
+  threshold_correct_of_20: 18      # CHECK with the panel
+cost:
+  hardware_total_cedis: null       # CHECK: sum of the parts list in 08_device
+  lifetime_recognitions: null      # CHECK: ASSUMPTION agreed with your supervisor
+  electricity_cedis_per_kwh: null  # CHECK: current tariff, with the date checked
+device:
+  phase_for_results: measure

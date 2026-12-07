@@ -1,0 +1,62 @@
+# DEMO settings: synthetic data only. Every number here is for rehearsal, not a result.
+mode: demo
+seed: 379
+seeds: [379, 380]                 # real study: at least 5 seeds
+paths:
+  data_dir: 02_data/synthetic
+  live_npz: 02_data/synthetic/ghsl_live.npz
+  source_npz: 02_data/synthetic/asl_source.npz
+  lexicon_npz: 02_data/synthetic/lexicon_refs.npz
+  teacher_csv: 02_data/synthetic/teacher_sheet.csv
+  device_log_csv: 02_data/synthetic/device_log.csv
+  logs_dir: 05_experiments/logs
+  tables_dir: 06_results/tables
+  figures_dir: 06_results/figures
+data:
+  n_signers: 10                   # real: 10 to 15 (floor 10)
+  n_signs: 8                      # K. Real: 30 to 50, fixed by the co-designer panel
+  reps: 5
+  adapt_reps: 3                   # seeded split, fixed before collection
+  test_reps: 2
+  frames: 24                      # demo resamples every sign to 24 frames
+  source_signs: 12                # synthetic "ASL" pretraining classes
+  source_signers: 12
+model:
+  backend: spoter_local           # spoter_local (this repo) or spoter_official (cloned repo, real study)
+  hidden_dim: 108                 # 54 points x 2
+  heads: 2                        # real study: 9 (SPOTER)
+  enc_layers: 1                   # real study: 6
+  dec_layers: 1                   # real study: 6
+  ff_dim: 64                      # real study: 2048
+  pos_mode: single                # single = as in SPOTER's released code (INFERRED). per_frame = as the paper reads
+train:
+  optimizer: adam                 # demo only, so the tiny model learns in a few epochs. Real study: sgd (SPOTER)
+  batch_size: 16                  # real study: 1 (SPOTER code)
+  lr: 0.003
+  pretrain_epochs: 8
+  freeze_epochs: 3                # real study: 30
+  finetune_epochs: 8              # real study: 120 (at lr x 0.1)
+  finetune_lr_factor: 0.1
+  scratch_epochs: 11              # matched: freeze + finetune epochs
+  paper_epochs: 14                # L4 on GhSL with the paper's schedule. Real study: 350
+  adapt_steps: 10                 # k-shot steps for the new signer, fixed in advance
+  k_values: [0, 1, 2, 3]
+stats:
+  alpha: 0.05
+  bootstrap: 2000                 # real study: 10000
+  margin_floor_points: 5.0        # one more correct sign per 20 attempts (decision anchor). CHECK with panel
+  wlasl_seed_sd_points: null      # filled in week 2 from the WLASL100 rebuild. Margin = max(floor, 2 x SD)
+  family_p: [L1_floor, L2_teacher, L2b_lexicon_dtw, L2b_device_dtw, L3_all_joints, L4_paper_scratch, L5_matched]
+  family_s: [L5_matched@k1, L5_matched@k2, L5_matched@k3, L5_hands_only, L5_body_only]
+  positive_control_sims: 200
+  positive_control_signers: 10
+wlasl_rebuild:                    # real study only (04b prints the commands in the demo)
+  epochs: 350
+  lr: 0.001
+  train_csv: CHECK_train.csv
+  val_csv: CHECK_val.csv
+  test_csv: CHECK_test.csv
+trust:
+  threshold_correct_of_20: 18     # CHECK with the panel
+device:
+  phase_for_results: measure

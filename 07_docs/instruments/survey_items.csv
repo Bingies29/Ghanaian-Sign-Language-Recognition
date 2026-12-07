@@ -1,0 +1,218 @@
+form,section,code,wording,format,labels,required,critical
+07,Consent,consent1,Eligibility and age (wording differs per form: see each form),tick box,ticked / not ticked,yes,yes
+07,Consent,consent2,"I have read the information above, or had it signed to me, and I understand what the study involves.",tick box,ticked / not ticked,yes,yes
+07,Consent,consent3,I understand that taking part is voluntary and that I may stop at any time without giving a reason.,tick box,ticked / not ticked,yes,yes
+07,Consent,consent4,I understand that my answers are confidential and that published results will report them only in summary form.,tick box,ticked / not ticked,yes,yes
+07,Consent,consent5,I agree to take part (form 09 adds: and to my body and hand points being used to train and test the recognition model).,tick box,ticked / not ticked,yes,yes
+07,Consent,share6,Optional: I agree that my anonymised answers may be shared with approved researchers through a controlled-access research data archive.,tick box,ticked / not ticked,no,yes
+08,Consent,consent1,Eligibility and age (wording differs per form: see each form),tick box,ticked / not ticked,yes,yes
+08,Consent,consent2,"I have read the information above, or had it signed to me, and I understand what the study involves.",tick box,ticked / not ticked,yes,yes
+08,Consent,consent3,I understand that taking part is voluntary and that I may stop at any time without giving a reason.,tick box,ticked / not ticked,yes,yes
+08,Consent,consent4,I understand that my answers are confidential and that published results will report them only in summary form.,tick box,ticked / not ticked,yes,yes
+08,Consent,consent5,I agree to take part (form 09 adds: and to my body and hand points being used to train and test the recognition model).,tick box,ticked / not ticked,yes,yes
+08,Consent,share6,Optional: I agree that my anonymised answers may be shared with approved researchers through a controlled-access research data archive.,tick box,ticked / not ticked,no,yes
+09,Consent,consent1,Eligibility and age (wording differs per form: see each form),tick box,ticked / not ticked,yes,yes
+09,Consent,consent2,"I have read the information above, or had it signed to me, and I understand what the study involves.",tick box,ticked / not ticked,yes,yes
+09,Consent,consent3,I understand that taking part is voluntary and that I may stop at any time without giving a reason.,tick box,ticked / not ticked,yes,yes
+09,Consent,consent4,I understand that my answers are confidential and that published results will report them only in summary form.,tick box,ticked / not ticked,yes,yes
+09,Consent,consent5,I agree to take part (form 09 adds: and to my body and hand points being used to train and test the recognition model).,tick box,ticked / not ticked,yes,yes
+09,Consent,share6,Optional: I agree that my anonymised answers may be shared with approved researchers through a controlled-access research data archive.,tick box,ticked / not ticked,no,yes
+07,A,P_A1,Your main role on this panel,single choice,Deaf GhSL user (co-designer) | Teacher of the deaf | GhSL interpreter | Other,no,no
+07,A,P_A2,Years of experience in that role,single choice,Under 5 | 5 to 9 | 10 to 19 | 20 or more,no,no
+07,A,P_A3,Where you work or study,single choice,School for the deaf | Inclusive school | Association of the deaf | Other,no,no
+07,A,P_A4,Region where you learned or teach GhSL,short text,CHECK list,no,no
+07,C,C01_rel,Relevance of the sign: teacher,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C01_clear,Is 'teacher' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C01_variant,Common regional variant of 'teacher'?,yes/no,Yes | No,no,no
+07,C,C02_rel,Relevance of the sign: student,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C02_clear,Is 'student' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C02_variant,Common regional variant of 'student'?,yes/no,Yes | No,no,no
+07,C,C03_rel,Relevance of the sign: class,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C03_clear,Is 'class' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C03_variant,Common regional variant of 'class'?,yes/no,Yes | No,no,no
+07,C,C04_rel,Relevance of the sign: school,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C04_clear,Is 'school' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C04_variant,Common regional variant of 'school'?,yes/no,Yes | No,no,no
+07,C,C05_rel,Relevance of the sign: book,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C05_clear,Is 'book' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C05_variant,Common regional variant of 'book'?,yes/no,Yes | No,no,no
+07,C,C06_rel,Relevance of the sign: read,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C06_clear,Is 'read' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C06_variant,Common regional variant of 'read'?,yes/no,Yes | No,no,no
+07,C,C07_rel,Relevance of the sign: write,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C07_clear,Is 'write' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C07_variant,Common regional variant of 'write'?,yes/no,Yes | No,no,no
+07,C,C08_rel,Relevance of the sign: pen,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C08_clear,Is 'pen' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C08_variant,Common regional variant of 'pen'?,yes/no,Yes | No,no,no
+07,C,C09_rel,Relevance of the sign: paper,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C09_clear,Is 'paper' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C09_variant,Common regional variant of 'paper'?,yes/no,Yes | No,no,no
+07,C,C10_rel,Relevance of the sign: board,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C10_clear,Is 'board' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C10_variant,Common regional variant of 'board'?,yes/no,Yes | No,no,no
+07,C,C11_rel,Relevance of the sign: question,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C11_clear,Is 'question' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C11_variant,Common regional variant of 'question'?,yes/no,Yes | No,no,no
+07,C,C12_rel,Relevance of the sign: answer,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C12_clear,Is 'answer' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C12_variant,Common regional variant of 'answer'?,yes/no,Yes | No,no,no
+07,C,C13_rel,Relevance of the sign: understand,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C13_clear,Is 'understand' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C13_variant,Common regional variant of 'understand'?,yes/no,Yes | No,no,no
+07,C,C14_rel,Relevance of the sign: not understand,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C14_clear,Is 'not understand' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C14_variant,Common regional variant of 'not understand'?,yes/no,Yes | No,no,no
+07,C,C15_rel,Relevance of the sign: repeat,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C15_clear,Is 'repeat' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C15_variant,Common regional variant of 'repeat'?,yes/no,Yes | No,no,no
+07,C,C16_rel,Relevance of the sign: again,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C16_clear,Is 'again' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C16_variant,Common regional variant of 'again'?,yes/no,Yes | No,no,no
+07,C,C17_rel,Relevance of the sign: finish,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C17_clear,Is 'finish' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C17_variant,Common regional variant of 'finish'?,yes/no,Yes | No,no,no
+07,C,C18_rel,Relevance of the sign: start,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C18_clear,Is 'start' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C18_variant,Common regional variant of 'start'?,yes/no,Yes | No,no,no
+07,C,C19_rel,Relevance of the sign: wait,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C19_clear,Is 'wait' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C19_variant,Common regional variant of 'wait'?,yes/no,Yes | No,no,no
+07,C,C20_rel,Relevance of the sign: help,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C20_clear,Is 'help' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C20_variant,Common regional variant of 'help'?,yes/no,Yes | No,no,no
+07,C,C21_rel,Relevance of the sign: yes,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C21_clear,Is 'yes' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C21_variant,Common regional variant of 'yes'?,yes/no,Yes | No,no,no
+07,C,C22_rel,Relevance of the sign: no,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C22_clear,Is 'no' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C22_variant,Common regional variant of 'no'?,yes/no,Yes | No,no,no
+07,C,C23_rel,Relevance of the sign: please,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C23_clear,Is 'please' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C23_variant,Common regional variant of 'please'?,yes/no,Yes | No,no,no
+07,C,C24_rel,Relevance of the sign: thank you,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C24_clear,Is 'thank you' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C24_variant,Common regional variant of 'thank you'?,yes/no,Yes | No,no,no
+07,C,C25_rel,Relevance of the sign: sorry,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C25_clear,Is 'sorry' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C25_variant,Common regional variant of 'sorry'?,yes/no,Yes | No,no,no
+07,C,C26_rel,Relevance of the sign: good,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C26_clear,Is 'good' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C26_variant,Common regional variant of 'good'?,yes/no,Yes | No,no,no
+07,C,C27_rel,Relevance of the sign: wrong,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C27_clear,Is 'wrong' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C27_variant,Common regional variant of 'wrong'?,yes/no,Yes | No,no,no
+07,C,C28_rel,Relevance of the sign: right (correct),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C28_clear,Is 'right (correct)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C28_variant,Common regional variant of 'right (correct)'?,yes/no,Yes | No,no,no
+07,C,C29_rel,Relevance of the sign: sit,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C29_clear,Is 'sit' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C29_variant,Common regional variant of 'sit'?,yes/no,Yes | No,no,no
+07,C,C30_rel,Relevance of the sign: stand,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C30_clear,Is 'stand' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C30_variant,Common regional variant of 'stand'?,yes/no,Yes | No,no,no
+07,C,C31_rel,Relevance of the sign: come,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C31_clear,Is 'come' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C31_variant,Common regional variant of 'come'?,yes/no,Yes | No,no,no
+07,C,C32_rel,Relevance of the sign: go,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C32_clear,Is 'go' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C32_variant,Common regional variant of 'go'?,yes/no,Yes | No,no,no
+07,C,C33_rel,Relevance of the sign: look,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C33_clear,Is 'look' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C33_variant,Common regional variant of 'look'?,yes/no,Yes | No,no,no
+07,C,C34_rel,Relevance of the sign: listen (attend),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C34_clear,Is 'listen (attend)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C34_variant,Common regional variant of 'listen (attend)'?,yes/no,Yes | No,no,no
+07,C,C35_rel,Relevance of the sign: toilet,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C35_clear,Is 'toilet' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C35_variant,Common regional variant of 'toilet'?,yes/no,Yes | No,no,no
+07,C,C36_rel,Relevance of the sign: water,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C36_clear,Is 'water' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C36_variant,Common regional variant of 'water'?,yes/no,Yes | No,no,no
+07,C,C37_rel,Relevance of the sign: eat,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C37_clear,Is 'eat' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C37_variant,Common regional variant of 'eat'?,yes/no,Yes | No,no,no
+07,C,C38_rel,Relevance of the sign: break time,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C38_clear,Is 'break time' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C38_variant,Common regional variant of 'break time'?,yes/no,Yes | No,no,no
+07,C,C39_rel,Relevance of the sign: home,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C39_clear,Is 'home' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C39_variant,Common regional variant of 'home'?,yes/no,Yes | No,no,no
+07,C,C40_rel,Relevance of the sign: tomorrow,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C40_clear,Is 'tomorrow' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C40_variant,Common regional variant of 'tomorrow'?,yes/no,Yes | No,no,no
+07,C,C41_rel,Relevance of the sign: today,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C41_clear,Is 'today' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C41_variant,Common regional variant of 'today'?,yes/no,Yes | No,no,no
+07,C,C42_rel,Relevance of the sign: yesterday,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C42_clear,Is 'yesterday' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C42_variant,Common regional variant of 'yesterday'?,yes/no,Yes | No,no,no
+07,C,C43_rel,Relevance of the sign: name,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C43_clear,Is 'name' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C43_variant,Common regional variant of 'name'?,yes/no,Yes | No,no,no
+07,C,C44_rel,Relevance of the sign: how,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C44_clear,Is 'how' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C44_variant,Common regional variant of 'how'?,yes/no,Yes | No,no,no
+07,C,C45_rel,Relevance of the sign: what,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C45_clear,Is 'what' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C45_variant,Common regional variant of 'what'?,yes/no,Yes | No,no,no
+07,C,C46_rel,Relevance of the sign: why,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C46_clear,Is 'why' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C46_variant,Common regional variant of 'why'?,yes/no,Yes | No,no,no
+07,C,C47_rel,Relevance of the sign: where,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C47_clear,Is 'where' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C47_variant,Common regional variant of 'where'?,yes/no,Yes | No,no,no
+07,C,C48_rel,Relevance of the sign: number,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C48_clear,Is 'number' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C48_variant,Common regional variant of 'number'?,yes/no,Yes | No,no,no
+07,C,C49_rel,Relevance of the sign: count,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C49_clear,Is 'count' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C49_variant,Common regional variant of 'count'?,yes/no,Yes | No,no,no
+07,C,C50_rel,Relevance of the sign: test,4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C50_clear,Is 'test' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C50_variant,Common regional variant of 'test'?,yes/no,Yes | No,no,no
+07,C,C51_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C51_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C51_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C52_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C52_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C52_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C53_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C53_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C53_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C54_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C54_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C54_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C55_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C55_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C55_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C56_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C56_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C56_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C57_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C57_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C57_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C58_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C58_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C58_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C59_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C59_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C59_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,C,C60_rel,Relevance of the sign: (team adds),4-point relevance,1 Not relevant | 2 Somewhat relevant | 3 Quite relevant | 4 Highly relevant,no,yes
+07,C,C60_clear,Is '(team adds)' a clear label for one GhSL sign?,yes/no,Yes | No,no,no
+07,C,C60_variant,Common regional variant of '(team adds)'?,yes/no,Yes | No,no,no
+07,D,P_D1,Correct out of 20 needed before the device may speak a sign in a lesson,single choice,14 | 15 | 16 | 17 | 18 | 19 | 20,no,yes
+07,D,P_D2,More correct signs out of 20 that would make you choose a new device,single choice,0 | 1 | 2 | 3 | 4 or more,no,yes
+07,D,P_D3,Longest acceptable wait after a sign,single choice,1 s | 2 s | 3 s | 5 s | 8 s | longer,no,yes
+07,D,P_D4,Which is worse in a lesson,single choice,Wrong word | Missed sign | Equally bad,no,yes
+08,A,T_A1,Years of teaching,single choice,Under 5 | 5 to 9 | 10 to 19 | 20 or more,no,no
+08,A,T_A2,Have you taught a deaf learner before,yes/no,Yes | No,no,no
+08,A,T_A3,Your GhSL today,single choice,None | A few signs | Basic phrases,no,no
+08,A,T_A4,Can you hold a conversation in GhSL (eligibility; Yes ends the sheet),yes/no skip,Yes | No,no,yes
+08,C,guess,Teacher's choice for one instance ID,single choice,1 to K | dont_know,no,yes
+09,B,S_B1,Age,single choice band,18 to 24 | 25 to 34 | 35 to 44 | 45 to 54 | 55 or older | Prefer not to say,no,no
+09,B,S_B2,Gender,single choice,Woman | Man | Prefer not to say,no,no
+09,B,S_B3,Age when you started using GhSL,single choice band,Before 6 | 6 to 12 | 13 to 17 | 18 or older | Prefer not to say,no,no
+09,B,S_B4,Years using GhSL,single choice band,Under 5 | 5 to 9 | 10 to 19 | 20 or more,no,no
+09,B,S_B5,Region of the school where you learned GhSL,short text,CHECK list | Prefer not to say,no,no
+09,B,S_B6,Hand you sign with most,single choice,Right | Left | Both,no,no

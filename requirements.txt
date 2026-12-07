@@ -1,0 +1,9 @@
+# Core, CPU is enough. Tested versions in 07_docs/TEST_REPORT.md
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pyyaml>=6.0
+matplotlib>=3.8
+torch>=2.2
+pytest>=8.0
